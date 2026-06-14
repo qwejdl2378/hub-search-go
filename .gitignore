@@ -1,0 +1,21 @@
+# Development files
+.agent/
+
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+test/
+# Virtual environments
+.venv
+.hub-search/
+
+# Go-generated files
+/hub-search
+/hub-search-go
+*.exe
+*.test
+*.prof
